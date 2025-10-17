@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Data / large files
+*.pkl
+*.h5
+*.ckpt
+*.pt
+*.dll
